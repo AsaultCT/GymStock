@@ -1,0 +1,97 @@
+<section id="acceso">
+    <h1>Acceso administrativo</h1>
+    <form class="paper login">
+        <label>
+            Usuario
+            <input name="username" autocomplete="username" required />
+        </label>
+        <label>
+            Contraseña
+            <input name="password" type="password" autocomplete="current-password" required />
+        </label>
+        <button>Iniciar sesión</button>
+    </form>
+</section>
+<section id="gestion" hidden>
+    <div class="bar">
+        <h1>Administración.</h1>
+        <button class="quiet" id="salir"></button>
+    </div>
+    <nav class="tabs" aria-label="Gestión"></nav>
+    <div class="bar">
+        <h2></h2>
+        <button id="nuevo"></button>
+    </div>
+    <form class="paper editor" hidden>
+        <h3></h3>
+        <div class="fields"></div>
+        <p hidden>Para registrar un ajuste, indica cuántas unidades entran (+) o salen (−).</p>
+        <button>Guardar</button>
+        <button type="button" class="quiet cerrar">Cerrar</button>
+    </form>
+    <form class="filters" hidden>
+        <label>
+            Informe
+            <select name="tipo">
+                <option value="inventario">Inventario</option>
+                <option value="movimientos">Movimientos</option>
+                <option value="ventas">Ventas</option>
+                <option value="ranking">Más vendidos</option>
+            </select>
+        </label>
+        <label>
+            Desde
+            <input name="desde" type="date" />
+        </label>
+        <label>
+            Hasta
+            <input name="hasta" type="date" />
+        </label>
+        <label>
+            Cliente
+            <input name="cliente" placeholder="Nombre o correo" />
+        </label>
+        <label>
+            Estado
+            <select name="estado">
+                <option value="">Todos</option>
+                <option>PENDIENTE</option>
+                <option>CONFIRMADO</option>
+                <option>ENTREGADO</option>
+                <option>CANCELADO</option>
+            </select>
+        </label>
+        <label>
+            Producto
+            <select name="producto"></select>
+        </label>
+        <label>
+            Categoría
+            <select name="categoria"></select>
+        </label>
+        <label class="check">
+            <input name="bajo" type="checkbox" value="true" />
+            Stock bajo
+        </label>
+        <button>Aplicar</button>
+        <button type="button" id="csv" class="quiet">Exportar CSV</button>
+    </form>
+    <dl class="metrics"></dl>
+    <div class="tablewrap" tabindex="0">
+        <table>
+            <thead></thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <p class="vacia" hidden>No hay registros para esta consulta.</p>
+    <section class="paper pedido" hidden>
+        <h3></h3>
+        <p class="contacto"></p>
+        <p class="direccion"></p>
+        <div class="partidas"></div>
+        <strong></strong>
+        <div class="actions"></div>
+    </section>
+</section>
+<p class="error" role="alert" hidden></p>
+<p class="success" role="status" hidden></p>

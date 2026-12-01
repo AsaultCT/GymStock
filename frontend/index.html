@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="es-CO">
+
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>GymStock · Suplementos deportivos</title>
+        <link rel="icon" href="/marca.svg" />
+        <link rel="stylesheet" href="/style.css" />
+        <script type="module" src="/tienda.js"></script>
+    </head>
+
+    <body>
+
+        <a class="skip" href="#contenido" id="saltar">Saltar al contenido</a>
+
+        <header class="top">
+
+            <div class="shell nav">
+                <a class="brand" href="#inicio">
+                    <img src="/marca.svg" alt="" />
+                    GymStock
+                    <span>.</span>
+                </a>
+                <nav aria-label="Tienda">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#catalogo">Catálogo</a>
+                </nav>
+                <a class="cartlink" href="#carrito">
+                    Carrito
+                    <b id="unidades">0</b>
+                </a>
+            </div>
+
+        </header>
+
+
+        <main id="contenido" tabindex="-1" class="shell">
+            <p class="error" role="alert" hidden id="error"></p>
+            <div id="vista"></div>
+        </main>
+
+
+        <aside hidden class="notice">
+            <span></span>
+            <a href="#carrito">Ver carrito</a>
+            <button class="quiet" aria-label="Cerrar aviso">×</button>
+        </aside>
+
+
+        <footer>
+            <div class="shell foot">
+                <b>GymStock</b>
+                <span>Colombia · Precios en COP</span>
+                <a href="#admin">Administración</a>
+            </div>
+            <div class="shell credits">
+                Gymstock
+            </div>
+        </footer>
+
+
+        <template id="inicio">
+
+
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>
+                        Suplementos
+                        <br />
+                        deportivos
+                        <span>.</span>
+                    </h1>
+                    <p>
+                        Creatina, proteínas y preentrenos.
+                        <br />
+                        Encuentra tu marca, sabor y presentación.
+                    </p>
+                    <a class="button" href="#catalogo">Explorar catálogo</a>
+                </div>
+                <a class="feature">
+                    <div class="envase"></div>
+                    <div>
+                        <small></small>
+                        <strong></strong>
+                        <span></span>
+                    </div>
+                </a>
+            </section>
+
+
+
+            <section class="bestsellers">
+                <div class="sectionhead">
+                    <h2>Los más vendidos</h2>
+                    <a href="#catalogo">Ver todo el catálogo</a>
+                </div>
+                <ol class="ranking"></ol>
+            </section>
+
+
+        </template>
+
+
+
+        <template id="puesto">
+            <li>
+                <a>
+                    <div class="rankphoto">
+                        <b></b>
+                        <div class="envase"></div>
+                    </div>
+                    <small></small>
+                    <h3></h3>
+                    <p></p>
+                    <strong></strong>
+                    <del></del>
+                    <small class="rebaja"></small>
+                    <span></span>
+                </a>
+            </li>
+        </template>
+
+
+
+
+        <template id="catalogo">
+            <section class="catalog">
+                <h1>Catálogo</h1>
+                <form class="busqueda">
+                    <label>
+                        Buscar por nombre o marca
+                        <input type="search" name="q" placeholder="Ej. creatine, MuscleTech" />
+                    </label>
+                    <label>
+                        Categoría
+                        <select name="categoria">
+                            <option value="">Todas</option>
+                        </select>
+                    </label>
+                    <label>
+                        Marca
+                        <select name="marca">
+                            <option value="">Todas</option>
+                        </select>
+                    </label>
+                    <label>
+                        Desde (COP)
+                        <input name="min" type="number" min="0" />
+                    </label>
+                    <label>
+                        Hasta (COP)
+                        <input name="max" type="number" min="0" />
+                    </label>
+                    <label>
+                        Ordenar por
+                        <select name="orden">
+                            <option value="popularidad">Más vendidos</option>
+                            <option value="menor">Menor precio</option>
+                            <option value="mayor">Mayor precio</option>
+                            <option value="nombre">Nombre</option>
+                        </select>
+                    </label>
+                    <label class="check">
+                        <input type="checkbox" name="disponible" value="true" />
+                        Solo disponibles
+                    </label>
+                    <label class="check">
+                        <input type="checkbox" name="oferta" value="true" />
+                        Solo ofertas
+                    </label>
+                    <button>Buscar</button>
+                    <button type="button" class="quiet">Limpiar</button>
+                </form>
+                <div class="grid"></div>
+                <button id="mas" hidden>Ver más productos</button>
+            </section>
+        </template>
+        <template id="tarjeta">
+            <article>
+                <a class="foto">
+                    <div class="envase"></div>
+                    <b></b>
+                </a>
+                <div class="byline"></div>
+                <h3><a></a></h3>
+                <p></p>
+                <strong></strong>
+                <del></del>
+                <div class="stockrow">
+                    <small></small>
+                    <button class="quiet">Agregar</button>
+                </div>
+            </article>
+        </template>
+
+
+
+        <template id="producto">
+            <a href="#catalogo" class="back">← Volver al catálogo</a>
+            <section class="detail">
+                <div class="productplate"><div class="envase"></div></div>
+                <div>
+                    <div class="kicker"></div>
+                    <h1></h1>
+                    <p class="presentacion"></p>
+                    <p class="descripcion"></p>
+                    <h3>
+                        <strong></strong>
+                        <del></del>
+                        <small class="rebaja"></small>
+                    </h3>
+                    <p class="disponibilidad"></p>
+                    <button>Agregar al carrito</button>
+                    <h4>Ficha técnica</h4>
+                    <p class="ficha"></p>
+                    <h4>Indicaciones</h4>
+                    <p class="precauciones"></p>
+                    <a class="fabricante" target="_blank" rel="noopener">
+                        Consultar etiqueta del fabricante
+                    </a>
+                </div>
+            </section>
+        </template>
+
+
+
+
+        <template id="carrito">
+            <h1>Tu carrito</h1>
+            <div class="checkout">
+                <section>
+                    <div id="lineas"></div>
+                    <h3 id="total"></h3>
+                </section>
+                <form class="paper">
+                    <h2>Finalizar compra</h2>
+                    <h3>Datos de entrega</h3>
+                    <label>
+                        Nombre completo
+                        <input name="nombre" required />
+                    </label>
+                    <label>
+                        Correo
+                        <input name="email" type="email" required />
+                    </label>
+                    <label>
+                        Teléfono
+                        <input name="telefono" type="tel" required />
+                    </label>
+                    <label>
+                        Dirección
+                        <input name="direccion" required />
+                    </label>
+                    <p>No se realiza ningún cobro en línea.</p>
+                    <button>Enviar pedido</button>
+                </form>
+            </div>
+            <div id="vacio" hidden>
+                <p>Tu carrito está vacío.</p>
+                <a class="button" href="#catalogo">Explorar catálogo</a>
+            </div>
+        </template>
+
+
+
+
+        <template id="linea">
+            <div class="basketrow">
+                <div>
+                    <h3></h3>
+                    <p class="presentacion"></p>
+                    <p class="precio"></p>
+                    <small></small>
+                </div>
+                <div>
+                    <button class="quiet menos">−</button>
+                    <span></span>
+                    <button class="quiet mas">+</button>
+                    <button class="link quitar">Quitar</button>
+                </div>
+            </div>
+        </template>
+
+
+
+        <template id="recibo">
+            <section class="receipt">
+                <p></p>
+                <h1></h1>
+                <div></div>
+                <h3></h3>
+                <a href="#catalogo">Volver al catálogo</a>
+            </section>
+        </template>
+
+        
+    </body>
+</html>

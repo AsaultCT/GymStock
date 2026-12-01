@@ -1,0 +1,609 @@
+[hidden] {
+    display: none !important;
+}
+.rankphoto .envase,
+.foto .envase {
+    display: block;
+    overflow: hidden;
+}
+.rankphoto img,
+.foto img {
+    min-height: 0;
+    min-width: 0;
+}
+:root {
+    font:
+        16px/1.5 Arial,
+        Helvetica,
+        sans-serif;
+    color: #171717;
+    background: #f2f0eb;
+    --red: #b83228;
+    --line: #cecac2;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+}
+a {
+    color: inherit;
+    text-underline-offset: 3px;
+}
+a:hover {
+    color: var(--red);
+}
+:focus-visible {
+    outline: 3px solid #216b96;
+    outline-offset: 3px;
+}
+.shell {
+    width: min(1220px, 92%);
+    margin: auto;
+}
+.top {
+    border-bottom: 1px solid var(--line);
+}
+.nav,
+.foot,
+.bar,
+.sectionhead,
+.actions,
+.stockrow,
+.basketrow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.nav {
+    height: 72px;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    font-size: 1.95rem;
+    letter-spacing: -0.06em;
+    font-weight: 800;
+}
+.brand img {
+    width: 32px;
+    margin-right: 8px;
+}
+.brand span,
+.hero h1 span,
+.actual {
+    color: var(--red);
+}
+.nav a,
+.feature,
+.ranking a,
+.grid h3 a {
+    text-decoration: none;
+}
+.nav nav {
+    margin-right: auto;
+    margin-left: 2rem;
+    display: flex;
+    gap: 1.3rem;
+}
+.nav nav a,
+.cartlink {
+    font-weight: 600;
+}
+.cartlink b {
+    background: #171717;
+    color: white;
+    padding: 2px 7px;
+}
+.shell:focus:not(:focus-visible) {
+    outline: none;
+}
+main {
+    min-height: 62vh;
+    padding: 2rem 0 4rem;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+    margin: 0 0 0.7rem;
+}
+h1,
+h2,
+h3 {
+    line-height: 1.13;
+}
+h1 {
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    letter-spacing: -0.045em;
+}
+h2 {
+    font-size: clamp(1.65rem, 3vw, 2.35rem);
+    letter-spacing: -0.035em;
+}
+h3 {
+    font-size: 1.15rem;
+}
+small,
+.byline,
+.kicker,
+.credits {
+    font-size: 0.86rem;
+    color: #514e48;
+}
+.kicker {
+    margin-bottom: 0.65rem;
+}
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    background: #252522;
+    color: white;
+}
+.hero-text {
+    padding: clamp(1.6rem, 5vw, 5rem);
+    align-self: center;
+}
+.hero h1 {
+    font-size: clamp(3rem, 5.8vw, 5.7rem);
+    line-height: 0.98;
+}
+.hero-text p {
+    color: #e4e0d9;
+    margin: 1.3rem 0 1.7rem;
+}
+.feature {
+    background: white;
+    color: #171717;
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    padding: clamp(1rem, 2vw, 2rem);
+    gap: 1rem;
+}
+.feature strong {
+    display: block;
+    font-size: clamp(1.5rem, 2.1vw, 2rem);
+    line-height: 1.08;
+    margin: 0.4rem 0;
+}
+.feature span {
+    color: #58544f;
+}
+.feature .envase {
+    width: 100%;
+}
+.envase {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+}
+.envase img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.feature img {
+    max-height: 320px;
+}
+.sectionhead {
+    margin: 2.6rem 0 1rem;
+}
+.sectionhead h2 {
+    margin: 0;
+}
+.ranking {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1rem;
+}
+.ranking li,
+.grid article {
+    min-width: 0;
+}
+.ranking span,
+.ranking small,
+.byline {
+    display: block;
+}
+.ranking span,
+.grid article p,
+.ranking li p {
+    font-size: 0.9rem;
+    color: #59554f;
+}
+.ranking li p {
+    margin-bottom: 0.45rem;
+}
+.ranking h3,
+.grid h3 {
+    margin: 0.25rem 0;
+}
+.rankphoto,
+.foto,
+.productplate {
+    display: grid;
+    place-items: center;
+    position: relative;
+    background: white;
+}
+.rankphoto,
+.foto {
+    aspect-ratio: 1.18;
+    margin-bottom: 0.75rem;
+}
+.rankphoto .envase,
+.foto .envase {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    padding: 0.6rem;
+}
+.rankphoto b,
+.foto b {
+    position: absolute;
+    z-index: 1;
+    top: 0.5rem;
+    left: 0.55rem;
+    background: white;
+    padding: 0.1rem 0.4rem;
+}
+.rankphoto b {
+    border-bottom: 2px solid var(--red);
+}
+.foto b,
+del {
+    font-size: 0.83rem;
+}
+.foto b {
+    color: var(--red);
+}
+del {
+    color: #625f59;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.2rem 1.3rem;
+    margin: 1.7rem 0;
+}
+.grid article {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.8rem;
+}
+.stockrow {
+    margin-top: 0.7rem;
+}
+.grid h3 a:hover,
+.ranking a:hover h3 {
+    text-decoration: underline;
+}
+.busqueda,
+.filters,
+.fields,
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    align-items: end;
+}
+.busqueda {
+    background: #e9e6df;
+    padding: 1.2rem;
+    margin-top: 1rem;
+}
+.busqueda label:first-child {
+    flex: 1 1 220px;
+}
+.busqueda input[type="number"] {
+    width: 9rem;
+}
+.busqueda label select {
+    max-width: 100%;
+}
+label {
+    display: grid;
+    gap: 0.25rem;
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+.check {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+}
+.check input {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--red);
+}
+input,
+select {
+    min-width: 0;
+    max-width: 100%;
+    font: inherit;
+    padding: 0.62rem;
+    background: white;
+    color: #171717;
+    border: 1px solid #aaa69d;
+    border-radius: 0;
+}
+button,
+.button {
+    display: inline-block;
+    cursor: pointer;
+    font:
+        600 0.94rem/1.2 Arial,
+        sans-serif;
+    border: 1px solid #171717;
+    background: #171717;
+    color: white;
+    text-decoration: none;
+    padding: 0.72rem 1rem;
+}
+.hero .button {
+    background: var(--red);
+    border-color: var(--red);
+}
+button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+.quiet,
+.tabs button,
+.link {
+    background: transparent;
+    color: #171717;
+    border-color: #aaa69d;
+}
+.link {
+    border: none;
+    text-decoration: underline;
+}
+.tabs button.on,
+button:hover:not(:disabled),
+.button:hover {
+    background: #37342f;
+    color: white;
+}
+.back {
+    display: inline-block;
+    margin-bottom: 1.1rem;
+}
+.detail,
+.checkout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(1.5rem, 5vw, 4rem);
+}
+.detail h1 {
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+}
+.productplate {
+    align-self: start;
+}
+.productplate .envase {
+    width: 80%;
+    aspect-ratio: 1;
+}
+.detail h4 {
+    margin: 1.3rem 0 0.3rem;
+}
+.notice {
+    position: fixed;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    border: 1px solid var(--line);
+    box-shadow: 0 3px 16px #0002;
+    padding: 0.7rem 1rem;
+    z-index: 3;
+    width: max-content;
+    max-width: 94vw;
+}
+.notice a {
+    margin: 0 0.6rem;
+}
+.paper,
+.metrics > div {
+    background: white;
+    border: 1px solid var(--line);
+    padding: 1.3rem;
+}
+.login {
+    max-width: 400px;
+}
+.paper label {
+    margin-bottom: 0.6rem;
+}
+.basketrow {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--line);
+}
+.basketrow + h3 {
+    margin-top: 1.5rem;
+}
+.receipt {
+    max-width: 620px;
+    margin: auto;
+    background: white;
+    padding: 2rem;
+}
+.error,
+.success {
+    padding: 0.75rem;
+    border-left: 3px solid var(--red);
+    background: white;
+}
+.bar,
+.tabs,
+.filters,
+.paper,
+.fields {
+    margin-bottom: 1rem;
+}
+.metrics {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.metrics dd {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.tablewrap {
+    overflow: auto;
+    max-width: 100%;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.92rem;
+    background: white;
+}
+td,
+th {
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    padding: 0.6rem 0.8rem;
+}
+th {
+    background: #e6e3dc;
+}
+.foot {
+    padding: 1.2rem 0;
+}
+.foot span {
+    margin-right: auto;
+}
+footer {
+    border-top: 1px solid var(--line);
+    padding-bottom: 1.4rem;
+}
+.credits {
+    font-size: 0.78rem;
+}
+.sr,
+.skip:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+@media (max-width: 850px) {
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .ranking {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .feature {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .feature img {
+        max-height: 205px;
+    }
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+}
+@media (max-width: 600px) {
+    .nav {
+        height: 60px;
+        gap: 0.55rem;
+    }
+    .nav nav {
+        gap: 0.6rem;
+        margin-left: auto;
+    }
+    .nav a {
+        font-size: 0.86rem;
+    }
+    .nav a.brand {
+        font-size: 1.4rem;
+    }
+    .brand img {
+        width: 24px;
+        margin-right: 4px;
+    }
+    main {
+        padding-top: 1rem;
+    }
+    .hero,
+    .detail,
+    .checkout {
+        grid-template-columns: 1fr;
+    }
+    .hero-text {
+        padding: 1.6rem;
+    }
+    .hero h1 {
+        font-size: 2.9rem;
+    }
+    .feature {
+        grid-template-columns: 2fr 3fr;
+        text-align: left;
+    }
+    .feature img {
+        max-height: 145px;
+    }
+    .feature strong {
+        font-size: 1.3rem;
+    }
+    .grid,
+    .ranking {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem 0.7rem;
+    }
+    .sectionhead,
+    .stockrow,
+    .bar,
+    .foot,
+    .basketrow {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+    .busqueda {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 0.85rem;
+    }
+    .busqueda label:first-child {
+        grid-column: span 2;
+    }
+    .busqueda input,
+    .busqueda input[type="number"] {
+        width: 100%;
+    }
+    .busqueda input[type="checkbox"] {
+        width: auto;
+    }
+    .grid h3,
+    .ranking h3 {
+        font-size: 1.02rem;
+    }
+    .foot span {
+        margin: 0;
+    }
+    .notice {
+        font-size: 0.85rem;
+    }
+    .productplate .envase {
+        width: 65%;
+    }
+    .fields label {
+        width: 100%;
+    }
+}
